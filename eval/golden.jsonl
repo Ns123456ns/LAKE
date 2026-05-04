@@ -1,0 +1,2 @@
+{"id":"discover-family-lake","stage":"Discover","message":"Where should we go for a family lake weekend?","must_contain":["family"],"forbidden_venue_ids":[]}
+{"id":"reserve-no-hallucination","stage":"Reserve","message":"Is this exact cabin available and pet friendly?","must_contain":[],"forbidden_venue_ids":["invented-property"]}

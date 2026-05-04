@@ -1,0 +1,2 @@
+"""Versioned playbook prompt assets."""
+
